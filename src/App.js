@@ -2,14 +2,14 @@
 function App() {
 return(
 <>
-  <header className="header">
+  <header className="header">      
     <h1>Web Dev Roadmap</h1>
     <ul className="flex">
       <li className="main-list">
         <a className="main-link" href="www">
          
           Basics
-        </a>
+        </a> 
       </li>
       <li className="main-list">
         <a className="main-link" href="www">
