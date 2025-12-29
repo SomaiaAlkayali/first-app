@@ -1,11 +1,13 @@
 
 import Header from "../component/Header"
 import Footer from "../component/Footer"
+import Content from "../component/Content"
 export default function Frameworks() {
   return (
     <div> 
      <Header/>
-      <main className="page-content">Frameworks</main>
+    
+     <Content data="Frameworks"/>
      <Footer/>
       </div>
   )
