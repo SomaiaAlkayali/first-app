@@ -8,7 +8,7 @@ export default function Basics() {
     <div>
      <Header/>
      
-        <Content data="Basics"  developer="somaia"/>
+        <Content data="Basics"  />
     <Footer/>
         </div>
   )

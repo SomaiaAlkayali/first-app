@@ -1,12 +1,12 @@
 
-
-export default function Content({data,developer}) {
+import"./content.css"
+export default function Content({data}) {
   return (
     
         <main  className="page-content">
             {data} page
             <br />
-           developer:{developer}
+        
         </main>
     
   );
