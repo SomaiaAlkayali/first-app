@@ -1,10 +1,13 @@
+import Footer from "../component/Footer";
+import Header from "../component/Header";
 
 
 export default function Basics() {
   return (
     <div>
-        <main>  Basics</main>
-      
+     <Header/>
+        <main className="page-content">  Basics</main>
+    <Footer/>
         </div>
   )
 }

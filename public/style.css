@@ -110,6 +110,7 @@ h1 {
   font-family: "Poppins", sans-serif;
 }
 
+
 /* ================= FOOTER ================= */
 footer {
   background-color: #19a8e3;
@@ -121,4 +122,13 @@ footer {
   bottom: 0;
   left: 0;
   width: 100%;
+}
+/*style for content*/
+.page-content{
+color: #000;
+display: flex;
+justify-content: center;
+align-content: center;
+min-height: calc(100vh - 160px);
+
 }
